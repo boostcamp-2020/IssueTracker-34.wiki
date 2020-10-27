@@ -41,6 +41,7 @@
     - Docs: Documentation only changes
     - Feat: A new feature
     - Fix: A bug fix
+    - Add: add stuff (example scopes: files without feature, dependencies, etc)
     - Perf: A code change that improves performance
     - Refactor: A code change that neither fixes a bug nor adds a feature
     - Test: Adding missing tests or correcting existing tests
