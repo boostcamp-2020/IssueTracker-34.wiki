@@ -1,5 +1,7 @@
 # 이슈트래커 34조
 
+- [요구사항 분석서](https://github.com/boostcamp-2020/IssueTracker-34/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D%EC%84%9C)
+
 ## Documents
 
 - [ERD](https://github.com/boostcamp-2020/IssueTracker-34/wiki/ERD)
