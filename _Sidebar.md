@@ -1,5 +1,10 @@
 # 이슈트래커 34조
 
+## Documents
+
+- [ERD](https://github.com/boostcamp-2020/IssueTracker-34/wiki/ERD)
+- [MySQL Foward Engineering](https://github.com/boostcamp-2020/IssueTracker-34/wiki/MySQL-Foward-Engineering)
+
 <details><summary>개발 일지</summary>
 <p>
 
