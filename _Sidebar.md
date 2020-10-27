@@ -26,7 +26,7 @@
 <details><summary>스프린트 계획 회의 회의록</summary>
 <p>
 
-- [2020.10.26 회의록](https://github.com/boostcamp-2020/IssueTracker-34/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98-%ED%9A%8C%EC%9D%98%EB%A1%9D-(20.10.26))
+- [2020.10.26 회의록](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.10.26-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 </p>
 </details>
