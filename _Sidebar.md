@@ -1,3 +1,13 @@
+# 이슈트래커 34조
+
+<details><summary>개발 일지</summary>
+<p>
+
+
+
+</p>
+</details>
+
 <details><summary>데일리 스크럼</summary>
 <p>
 
