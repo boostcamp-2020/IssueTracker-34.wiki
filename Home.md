@@ -4,7 +4,7 @@
 
 | J064 류남광 | J169 임기봉  | J171 임채욱  | J211 탁성건 |
 | :--------: | :--------: | :---------: | :-------: |
-|   ![profile](https://user-images.githubusercontent.com/35261724/97651451-6dd91e80-1a9f-11eb-8baf-19d2fa93c77e.jpg =150x150)       |   ![](https://avatars2.githubusercontent.com/u/57941049?s=460&u=b20800e6bc681bf4c683143cbcf11b9aa7dcf50c&v=4 =150x150)       | ![](https://avatars1.githubusercontent.com/u/8137615?s=460&u=3cbc84a925ac49ae3603adbcff8b24b444e478da&v=4 =150x150) | ![](https://ca.slack-edge.com/T019JFET9H7-U019L4YL8N9-1da28c881b21-512 =150x150) |
+|   [![profile](https://user-images.githubusercontent.com/35261724/97651451-6dd91e80-1a9f-11eb-8baf-19d2fa93c77e.jpg =150x150)]       |   ![](https://avatars2.githubusercontent.com/u/57941049?s=460&u=b20800e6bc681bf4c683143cbcf11b9aa7dcf50c&v=4 =150x150)       | ![](https://avatars1.githubusercontent.com/u/8137615?s=460&u=3cbc84a925ac49ae3603adbcff8b24b444e478da&v=4 =150x150) | ![](https://ca.slack-edge.com/T019JFET9H7-U019L4YL8N9-1da28c881b21-512 =150x150) |
 | ISFJ     | ISFP     |  ISFJ   | ISFJ     |
 
 ## ⏲️ 타임 테이블
