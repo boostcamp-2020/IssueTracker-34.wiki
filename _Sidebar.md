@@ -10,6 +10,8 @@
 - [MySQL Foward Engineering](https://github.com/boostcamp-2020/IssueTracker-34/wiki/MySQL-Foward-Engineering)
 - [ERD v2](https://github.com/boostcamp-2020/IssueTracker-34/wiki/ERD-v2)
 - [MySQL Foward Engineering v2](https://github.com/boostcamp-2020/IssueTracker-34/wiki/MySQL-Foward-Engineering-v2)
+- [API 문서](https://github.com/boostcamp-2020/IssueTracker-34/wiki/API-%EB%AC%B8%EC%84%9C)
+
 <details><summary>개발 일지</summary>
 <p>
 
