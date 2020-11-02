@@ -1,1 +1,1 @@
-![스크린샷, 2020-11-02 16-33-27](https://user-images.githubusercontent.com/57941049/97841577-747ac680-1d29-11eb-9e0f-ca2d1c2aff6d.png)
+![erd v2](https://user-images.githubusercontent.com/57941049/97841606-865c6980-1d29-11eb-8de5-4e8fc0f7d52d.png)
