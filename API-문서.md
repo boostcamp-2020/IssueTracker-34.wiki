@@ -15,8 +15,8 @@
 |---|---|---|
 |getComments|GET|api/comment|
 |createComment|POST|api/comment|
-|editcomment|PATCH|api/comment|
-|deleteMilestone|DELETE|api/comment|
+|editComment|PATCH|api/comment|
+|deleteComment|DELETE|api/comment|
 
 <br />
 
