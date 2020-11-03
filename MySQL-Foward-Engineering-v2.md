@@ -30,9 +30,9 @@ DEFAULT CHARACTER SET = utf8;
 
 
 -- -----------------------------------------------------
--- Table `IssueTracker`.`user`
+-- Table `IssueTracker`.`users`
 -- -----------------------------------------------------
-CREATE TABLE IF NOT EXISTS `IssueTracker`.`user` (
+CREATE TABLE IF NOT EXISTS `IssueTracker`.`users` (
   `id` INT(11) NOT NULL AUTO_INCREMENT,
   `name` VARCHAR(45) NOT NULL,
   `profile_url` VARCHAR(45) NULL DEFAULT NULL,
@@ -47,22 +47,22 @@ DEFAULT CHARACTER SET = utf8;
 CREATE TABLE IF NOT EXISTS `IssueTracker`.`issues` (
   `id` INT(11) NOT NULL AUTO_INCREMENT,
   `user_id` INT(11) NOT NULL,
-  `milestones_id` INT(11) NOT NULL,
+  `milestone_id` INT(11) NOT NULL,
   `date` DATE NOT NULL,
   `title` VARCHAR(45) NOT NULL,
   `status_open_closed` TINYINT(4) NOT NULL,
   `content` LONGTEXT NULL DEFAULT NULL,
-  PRIMARY KEY (`id`, `user_id`, `milestones_id`),
+  PRIMARY KEY (`id`, `user_id`, `milestone_id`),
   INDEX `fk_issues_user1_idx` (`user_id` ASC),
-  INDEX `fk_issues_milestones1_idx` (`milestones_id` ASC),
+  INDEX `fk_issues_milestones1_idx` (`milestone_id` ASC),
   CONSTRAINT `fk_issues_milestones1`
-    FOREIGN KEY (`milestones_id`)
+    FOREIGN KEY (`milestone_id`)
     REFERENCES `IssueTracker`.`milestones` (`id`)
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
   CONSTRAINT `fk_issues_user1`
     FOREIGN KEY (`user_id`)
-    REFERENCES `IssueTracker`.`user` (`id`)
+    REFERENCES `IssueTracker`.`users` (`id`)
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = InnoDB
@@ -77,18 +77,18 @@ CREATE TABLE IF NOT EXISTS `IssueTracker`.`comments` (
   `comment` VARCHAR(45) NULL DEFAULT NULL,
   `date` DATE NULL DEFAULT NULL,
   `user_id` INT(11) NOT NULL,
-  `issues_id` INT(11) NOT NULL,
-  PRIMARY KEY (`id`, `user_id`, `issues_id`),
+  `issue_id` INT(11) NOT NULL,
+  PRIMARY KEY (`id`, `user_id`, `issue_id`),
   INDEX `fk_comments_user1_idx` (`user_id` ASC),
-  INDEX `fk_comments_issues1_idx` (`issues_id` ASC),
+  INDEX `fk_comments_issues1_idx` (`issue_id` ASC),
   CONSTRAINT `fk_comments_issues1`
-    FOREIGN KEY (`issues_id`)
+    FOREIGN KEY (`issue_id`)
     REFERENCES `IssueTracker`.`issues` (`id`)
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
   CONSTRAINT `fk_comments_user1`
     FOREIGN KEY (`user_id`)
-    REFERENCES `IssueTracker`.`user` (`id`)
+    REFERENCES `IssueTracker`.`users` (`id`)
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = InnoDB
@@ -112,13 +112,13 @@ DEFAULT CHARACTER SET = utf8;
 -- Table `IssueTracker`.`issues_has_labels`
 -- -----------------------------------------------------
 CREATE TABLE IF NOT EXISTS `IssueTracker`.`issues_has_labels` (
-  `issues_id` INT(11) NOT NULL,
+  `issue_id` INT(11) NOT NULL,
   `label_id` INT(11) NOT NULL,
-  PRIMARY KEY (`issues_id`, `label_id`),
+  PRIMARY KEY (`issue_id`, `label_id`),
   INDEX `fk_issues_has_labels_labels1_idx` (`label_id` ASC),
-  INDEX `fk_issues_has_labels_issues_idx` (`issues_id` ASC),
+  INDEX `fk_issues_has_labels_issues_idx` (`issue_id` ASC),
   CONSTRAINT `fk_issues_has_labels_issues`
-    FOREIGN KEY (`issues_id`)
+    FOREIGN KEY (`issue_id`)
     REFERENCES `IssueTracker`.`issues` (`id`)
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
@@ -132,22 +132,22 @@ DEFAULT CHARACTER SET = utf8;
 
 
 -- -----------------------------------------------------
--- Table `IssueTracker`.`assignee`
+-- Table `IssueTracker`.`assignees`
 -- -----------------------------------------------------
-CREATE TABLE IF NOT EXISTS `IssueTracker`.`assignee` (
-  `issues_id` INT(11) NOT NULL,
+CREATE TABLE IF NOT EXISTS `IssueTracker`.`assignees` (
+  `issue_id` INT(11) NOT NULL,
   `user_id` INT(11) NOT NULL,
-  PRIMARY KEY (`issues_id`, `user_id`),
+  PRIMARY KEY (`issue_id`, `user_id`),
   INDEX `fk_issues_has_user_user1_idx` (`user_id` ASC),
-  INDEX `fk_issues_has_user_issues1_idx` (`issues_id` ASC),
+  INDEX `fk_issues_has_user_issues1_idx` (`issue_id` ASC),
   CONSTRAINT `fk_issues_has_user_issues1`
-    FOREIGN KEY (`issues_id`)
+    FOREIGN KEY (`issue_id`)
     REFERENCES `IssueTracker`.`issues` (`id`)
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
   CONSTRAINT `fk_issues_has_user_user1`
     FOREIGN KEY (`user_id`)
-    REFERENCES `IssueTracker`.`user` (`id`)
+    REFERENCES `IssueTracker`.`users` (`id`)
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = InnoDB
