@@ -1,1 +1,1 @@
-![erd v2](https://user-images.githubusercontent.com/57941049/97841606-865c6980-1d29-11eb-8de5-4e8fc0f7d52d.png)
+![new_erd](https://user-images.githubusercontent.com/57941049/97951885-f678f700-1dde-11eb-99bd-48e97490fb9f.png)
