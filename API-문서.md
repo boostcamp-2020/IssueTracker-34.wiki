@@ -4,8 +4,8 @@
 
 |Name |HTTP METHOD |URL|
 |---|---|---|
-|addAssignee|POST|api/assignee|
-|deleteAssignee|DELETE|api/assignee|
+|addAssignee|POST|/assignee|
+|deleteAssignee|DELETE|/assignee|
 
 <br />
 
@@ -13,10 +13,10 @@
 
 |Name |HTTP METHOD |URL|
 |---|---|---|
-|getComments|GET|api/comment|
-|createComment|POST|api/comment|
-|editComment|PATCH|api/comment|
-|deleteComment|DELETE|api/comment|
+|getComments|GET|/comment|
+|createComment|POST|/comment|
+|editComment|PATCH|/comment|
+|deleteComment|DELETE|/comment|
 
 <br />
 
@@ -24,34 +24,34 @@
  
 |Name |HTTP METHOD |URL|
 |---|---|---|
-|createIssue|POST|api/issue|
-|editIssue|PATCH|api/issue|
-|getIssues|GET|api/issue|
+|createIssue|POST|/issue|
+|editIssue|PATCH|/issue|
+|getIssues|GET|/issue|
 
 <br />
 
 ### [Label](https://documenter.getpostman.com/view/12729266/TVYM4FhN)
 |Name |HTTP METHOD |URL|
 |---|---|---|
-|getLabels|GET|api/label|
-|createLabel|POST|api/label|
-|editLabel|PATCH|api/label|
-|deleteLabel|DELETE|api/label|
+|getLabels|GET|/label|
+|createLabel|POST|/label|
+|editLabel|PATCH|/label|
+|deleteLabel|DELETE|/label|
 
 <br />
 
 ### [Milestone](https://documenter.getpostman.com/view/13319553/TVYM4FhP)
 |Name |HTTP METHOD |URL|
 |---|---|---|
-|getMilestones|GET|api/milestone|
-|createMilestone|POST|api/milestone|
-|editMilestone|PATCH|api/milestone|
-|deleteMilestone|DELETE|api/milestone|
+|getMilestones|GET|/milestone|
+|createMilestone|POST|/milestone|
+|editMilestone|PATCH|/milestone|
+|deleteMilestone|DELETE|/milestone|
 
 <br />
 
 ### [User](https://documenter.getpostman.com/view/12977734/TVYM4FhQ)
 |Name |HTTP METHOD |URL|
 |---|---|---|
-|getUsers|POST|api/user|
-|login|GET|api/user|
+|getUsers|POST|/user|
+|login|GET|/user|
