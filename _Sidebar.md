@@ -55,7 +55,8 @@
 <details><summary>피어 세션</summary>
 <p>
 
-- [2020.10.30 피어 세션](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.10.30-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-1%EC%A3%BC%EC%B0%A8)
+- [2020.10.30 피어 세션](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.10.30-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98)
+- [2020.11.06 피어 세션](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.11.06-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98)
 
 </p>
 </details>
