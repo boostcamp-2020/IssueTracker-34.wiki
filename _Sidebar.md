@@ -48,6 +48,7 @@
 
 - [2020.10.26 회의록](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.10.26-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2020.11.02 회의록](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.11.02-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [2020.11.09 회의록](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.11.09-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 </p>
 </details>
