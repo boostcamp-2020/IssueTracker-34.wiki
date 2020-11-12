@@ -26,6 +26,7 @@
 - [2020.11.09 개발 일지](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.11.09-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
 - [2020.11.10 개발 일지](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.11.10-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
 - [2020.11.11 개발 일지](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.11.11-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
+- [2020.11.12 개발 일지](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.11.12-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
 </p>
 </details>
 
@@ -43,6 +44,7 @@
 - [2020.11.05 스크럼](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.11.05-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [2020.11.10 스크럼](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.11.10-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [2020.11.11 스크럼](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.11.11-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2020.11.12 스크럼](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.11.12-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </p>
 </details>
