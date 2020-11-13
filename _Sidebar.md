@@ -66,6 +66,7 @@
 - [2020.10.30 피어 세션](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.10.30-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98)
 - [2020.11.06 피어 세션](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.11.06-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98)
 - [2020.11.13 피어 세션 (남광, 성건)](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.11.13-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98-(%EB%82%A8%EA%B4%91,-%EC%84%B1%EA%B1%B4))
+- [2020.11.13 피어 세션 (기봉, 채욱)](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.11.13-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98-(%EA%B8%B0%EB%B4%89,-%EC%B1%84%EC%9A%B1))
 
 </p>
 </details>
