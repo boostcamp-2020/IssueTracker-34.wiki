@@ -45,6 +45,7 @@
 - [2020.11.10 스크럼](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.11.10-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [2020.11.11 스크럼](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.11.11-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [2020.11.12 스크럼](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.11.12-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2020.11.13 스크럼](https://github.com/boostcamp-2020/IssueTracker-34/wiki/2020.11.13-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </p>
 </details>
